@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size:Noto Sans;
+}
+body{
+    width:100vw;
+    height:100vh;
+    background: linear-gradient(280deg,pink,white,rgba(0, 0, 255, 0.126),rgba(255, 0, 0, 0.115),gray);
+    display: grid;
+    place-content:center;
+}
+  h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color:transparent;
+    background: linear-gradient(280deg,blue,purple,rgb(0, 255, 149),gray);
+    background-clip:text;
+    border-radius: 20px;
+    
+}
+.container{
+    width:750px;
+    height:500px;
+    background:rgba(128, 0, 107, 0.485);
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap:0;
+    overflow: hidden;
+    box-shadow: 10px 10px 10px gray;
+}
+.container .background{
+    width:60%;
+    height: 100%;
+    background: url("image1.png.svg");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+}
+.container .background .from-container{
+    width:40%;
+    height:100%;
+    padding:15px;
+
+
+}
+.container .background .from-container .from-title{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 0.5em;
+}
+.container  .from-container .from-title h2{
+    color:transparent;
+    background:linear-gradient(280deg, pink,red,blue);
+    background-clip: text;
+}
+.container .from-container .from-title  p{
+    font-size: 0.8em;
+    color:black;
+    font-size: 18px;
+    
+}
+.container .from-container form{
+    width:100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap:0.8em;
+
+}
+.from-container .input-field{
+    width:100%;
+    
+
+}
+.from-container .input-field label{
+    font-size: 0.8em;
+    font-weight: 510;
+    color:black;
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+.from-container .input-field input,
+.from-container .input-field select{
+    width:100%;
+    padding:6px;
+    margin-top: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+    outline: none; 
+    font-size: 15px;
+    
+}
+.from-container form button{
+    
+    width: 100%;
+    padding:8px;
+    background:rgb(126, 26, 126);
+    color:white;
+    outline: none;
+    border: 2px solid purple;
+    font-size: 1em;
+    font-weight: 520;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 40px;
+}
+.from-container  .input-field:focus-within label
+{
+     color:transparent;
+    background:linear-gradient(280deg, rgb(210, 192, 255),rgb(255, 132, 0),blue);
+    background-clip: text;
+}
+.from-container .input-field:focus-within input,
+.from-container .input-field:focus-within select{
+    border:1px solid green;
+}
